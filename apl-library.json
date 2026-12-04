@@ -1,0 +1,20 @@
+{
+  "name": "rpmfile",
+  "package": "rpmfile",
+  "version": "1.0.0",
+  "title": "مكتبة rpmfile — مكتبة rpmfile للغة APL للغة APL",
+  "description": "مكتبة rpmfile للغة APL. كلمات عربية للغة APL تلف حزمة rpmfile.",
+  "entry": "rpmfile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rpmfile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rpmfile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rpmfile"
+}
